@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-AgendadorHorariosApplication<agendador-horarios>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.V_Teles.agendador_horarios.AgendadorHorariosApplication",
+      "projectName": "agendador-horarios",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
